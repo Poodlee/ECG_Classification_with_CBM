@@ -1,0 +1,23 @@
+# 데이터 및 체크포인트 디렉토리 제외
+checkpoints/
+dataset/
+ECGFounder/
+processed_data/
+testing/
+
+# 로그 파일 디렉토리 제외
+logs/
+
+# 백업용 파이썬 파일 제외 (파일명에 _backup이 포함된 모든 .py 파일)
+*_backup*.py
+*.pyc
+
+# 다른 임시 파일 제외
+*.ipynb
+config.yaml
+
+# 결과 파일 제외
+*.png
+*.csv
+*.pth
+*.zip
